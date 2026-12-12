@@ -25,7 +25,7 @@ Hi there! I'm **Prince**, a first-year **BS Information Technology** student who
 
 ### 🗂️ Featured Work & Coursework
 - ✨ **[Cozy Voxel Portfolio](https://lobusp.github.io/Portfolio/)** — My personal portfolio website featuring a subtle voxel aesthetic, interactive pixel block-bursts, and a coursework archive.
-- 📁 **[BSIT Lab Tasks & Demos](https://github.com/Lobusp/Chiikawaaaaaa.s/tree/main/Midterm%20Output/Midterm)** — Java programming exercises covering 2D/3D arrays, methods, class packages, and recursion.
+- 📁 **[BSIT Lab Tasks & Demos](https://github.com/Lobusp/Portfolio/tree/main/Midterm%20Output/Midterm)** — Java programming exercises covering 2D/3D arrays, methods, class packages, and recursion.
 
 ---
 
